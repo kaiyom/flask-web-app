@@ -1,0 +1,19 @@
+[project]
+name = "flask-web-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mkaiyom", email = "mkaiyom@teamamericany.com" }
+]
+requires-python = ">=3.15.3"
+dependencies = [
+    "flask>=3.1.3",
+]
+
+[project.scripts]
+flask-web-app = "flask_web_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
